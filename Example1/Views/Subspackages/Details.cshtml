@@ -1,0 +1,26 @@
+﻿@model Example1.Models.Package
+
+@{
+    ViewBag.Title = "Details";
+}
+
+<h2>Details</h2>
+
+<div>
+    <h4>Package</h4>
+    <hr />
+    <dl class="dl-horizontal">
+        <dt>
+            @Html.DisplayNameFor(model => model.Package_Name)
+        </dt>
+
+        <dd>
+            @Html.DisplayFor(model => model.Package_Name)
+        </dd>
+
+    </dl>
+</div>
+<p>
+    @Html.ActionLink("Edit", "Edit", new { id = Model.Package_ID }) |
+    @Html.ActionLink("Back to List", "Index")
+</p>
